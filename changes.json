@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "at": "2026-11-30T18:35:57.493192+00:00",
+  "scope": "world",
+  "from_level": "YELLOW",
+  "to_level": "BLUE",
+  "kind": "evidence_changed",
+  "reasons": [
+   {
+    "source": "CISA KEV",
+    "title": "PHP Memory Corruption Vulnerability",
+    "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "published_at": "2026-10-26"
+   },
+   {
+    "source": "CISA KEV",
+    "title": "PHP Stale Internal Request-State Vulnerability",
+    "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "published_at": "2026-10-26"
+   },
+   {
+    "source": "CISA KEV",
+    "title": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
+    "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "published_at": "2026-11-18"
+   }
+  ],
+  "cards_added": [],
+  "cards_removed": [],
+  "resolution_reason": "警戒の根拠となった情報が対象期間を過ぎた、または経過観測に移行したため"
+ }
+]
