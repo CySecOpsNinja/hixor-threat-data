@@ -218,5 +218,13 @@
   "kev_total": 1810,
   "jpcert_notices": 21,
   "ipa_notices": 214
+ },
+ {
+  "date": "2026-12-04",
+  "japan": "YELLOW",
+  "world": "BLUE",
+  "kev_total": 1810,
+  "jpcert_notices": 21,
+  "ipa_notices": 214
  }
 ]
