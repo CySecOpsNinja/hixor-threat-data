@@ -28,5 +28,16 @@
   "cards_added": [],
   "cards_removed": [],
   "resolution_reason": "警戒の根拠となった情報が対象期間を過ぎた、または経過観測に移行したため"
+ },
+ {
+  "at": "2026-12-07T16:46:00.912464+00:00",
+  "scope": "world",
+  "from_level": "BLUE",
+  "to_level": "GREEN",
+  "kind": "evidence_changed",
+  "reasons": [],
+  "cards_added": [],
+  "cards_removed": [],
+  "resolution_reason": "警戒の根拠となった情報が対象期間を過ぎた、または経過観測に移行したため"
  }
 ]
