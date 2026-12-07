@@ -39,5 +39,23 @@
   "cards_added": [],
   "cards_removed": [],
   "resolution_reason": "警戒の根拠となった情報が対象期間を過ぎた、または経過観測に移行したため"
+ },
+ {
+  "at": "2026-12-07T20:10:58.797920+00:00",
+  "scope": "world",
+  "from_level": "GREEN",
+  "to_level": "YELLOW",
+  "kind": "escalation",
+  "reasons": [
+   {
+    "source": "CISA KEV",
+    "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+    "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "published_at": "2026-12-07"
+   }
+  ],
+  "cards_added": [],
+  "cards_removed": [],
+  "resolution_reason": null
  }
 ]
