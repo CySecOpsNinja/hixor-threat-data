@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T01:10:56.481717+00:00",
- "evaluated_at": "2026-12-09T01:10:56.481717+00:00",
+ "generated_at": "2026-12-09T04:35:56.984743+00:00",
+ "evaluated_at": "2026-12-09T04:35:56.984743+00:00",
  "calibration": {
   "active": false,
   "note": null
@@ -19,11 +19,79 @@
    "conflict_note": null,
    "evidence": [
     {
+     "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
+     "source": "JPCERT/CC",
+     "link": "https://www.jpcert.or.jp/at/2026/at260038.html",
+     "published_at": "2026-12-09T12:11+09:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
+     "evidence_class": "J2",
+     "lifecycle": "新規",
+     "severity_original": "注意喚起",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": [
+      "脆弱性"
+     ]
+    },
+    {
+     "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+     "source": "JPCERT/CC",
+     "link": "https://www.jpcert.or.jp/at/2026/at260037.html",
+     "published_at": "2026-12-09T12:11+09:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
+     "evidence_class": "J2",
+     "lifecycle": "新規",
+     "severity_original": "注意喚起",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": [
+      "セキュリティ更新"
+     ]
+    },
+    {
+     "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
+     "source": "IPA",
+     "link": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
+     "published_at": "2026-12-09T00:00:00+09:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
+     "evidence_class": "J2",
+     "lifecycle": "新規",
+     "severity_original": "注意喚起",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": [
+      "脆弱性"
+     ]
+    },
+    {
+     "title": "Microsoft 製品の脆弱性対策について(2026年12月)",
+     "source": "IPA",
+     "link": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+     "published_at": "2026-12-09T00:00:00+09:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
+     "evidence_class": "J2",
+     "lifecycle": "新規",
+     "severity_original": "注意喚起",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": [
+      "脆弱性"
+     ]
+    },
+    {
      "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-07",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "J2",
      "lifecycle": "新規",
      "severity_original": "悪用確認済み",
@@ -38,7 +106,7 @@
      "source": "JPCERT/CC",
      "link": "https://www.jpcert.or.jp/at/2026/at260036.html",
      "published_at": "2026-12-01T13:20+09:00",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -56,7 +124,7 @@
      "source": "IPA",
      "link": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
      "published_at": "2026-12-01T00:00:00+09:00",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -73,7 +141,7 @@
      "source": "IPA",
      "link": "https://www.ipa.go.jp/security/security-alert/2026/alert20261124.html",
      "published_at": "2026-11-24T00:00:00+09:00",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -91,7 +159,7 @@
      "source": "JPCERT/CC",
      "link": "https://www.jpcert.or.jp/at/2026/at260033.html",
      "published_at": "2026-11-20T13:40+09:00",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -109,7 +177,7 @@
      "source": "IPA",
      "link": "https://www.ipa.go.jp/security/security-alert/2026/alert20261120.html",
      "published_at": "2026-11-20T00:00:00+09:00",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -126,7 +194,7 @@
      "source": "IPA",
      "link": "https://www.ipa.go.jp/security/security-alert/2026/pre-alert20261119.html",
      "published_at": "2026-11-19T00:00:00+09:00",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -141,7 +209,7 @@
      "source": "IPA",
      "link": "https://www.ipa.go.jp/security/security-alert/2026/alert20261119.html",
      "published_at": "2026-11-19T00:00:00+09:00",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -152,70 +220,6 @@
      "content_signals": [
       "脆弱性",
       "CVE-"
-     ]
-    },
-    {
-     "title": "Oracle Java の脆弱性対策について(2026年11月)",
-     "source": "IPA",
-     "link": "https://www.ipa.go.jp/security/security-alert/2026/1118-jre.html",
-     "published_at": "2026-11-18T00:00:00+09:00",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
-     "evidence_class": "J2",
-     "lifecycle": "継続中",
-     "severity_original": "注意喚起",
-     "note": null,
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": [
-      "脆弱性"
-     ]
-    },
-    {
-     "title": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-     "source": "CISA KEV",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "published_at": "2026-11-18",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
-     "evidence_class": "J2",
-     "lifecycle": "継続中（対策なし）",
-     "severity_original": "悪用確認済み",
-     "note": "海外で悪用が確認されています。国内での発生は確認されていません。",
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": []
-    },
-    {
-     "title": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
-     "source": "CISA KEV",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "published_at": "2026-11-13",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
-     "evidence_class": "J2",
-     "lifecycle": "継続中（対策なし）",
-     "severity_original": "悪用確認済み",
-     "note": "海外で悪用が確認されています。国内での発生は確認されていません。",
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": []
-    },
-    {
-     "title": "注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
-     "source": "JPCERT/CC",
-     "link": "https://www.jpcert.or.jp/at/2026/at260035.html",
-     "published_at": "2026-11-11T11:20+09:00",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
-     "evidence_class": "J2",
-     "lifecycle": "継続中",
-     "severity_original": "注意喚起",
-     "note": null,
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": [
-      "セキュリティ更新"
      ]
     }
    ],
@@ -344,7 +348,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-07",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "J2",
      "lifecycle": "新規",
      "severity_original": "悪用確認済み",
@@ -359,7 +363,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-04",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "W",
      "lifecycle": "新規",
      "severity_original": "悪用確認済み",
@@ -374,7 +378,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-04",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "W",
      "lifecycle": "新規",
      "severity_original": "悪用確認済み",
@@ -389,7 +393,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-04",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "W",
      "lifecycle": "新規",
      "severity_original": "悪用確認済み",
@@ -404,7 +408,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-03",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "W",
      "lifecycle": "新規",
      "severity_original": "悪用確認済み",
@@ -419,7 +423,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-11-30",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "W",
      "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
@@ -434,7 +438,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-11-30",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "W",
      "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
@@ -449,7 +453,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-11-27",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "W",
      "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
@@ -464,7 +468,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-11-27",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "W",
      "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
@@ -479,7 +483,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-11-27",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "W",
      "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
@@ -494,7 +498,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-11-25",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "W",
      "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
@@ -509,7 +513,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-11-25",
-     "checked_at": "2026-12-09T01:10:56.481717+00:00",
+     "checked_at": "2026-12-09T04:35:56.984743+00:00",
      "evidence_class": "W",
      "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
@@ -651,6 +655,26 @@
  "notices_board": [
   {
    "source": "JPCERT/CC",
+   "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
+   "link": "https://www.jpcert.or.jp/at/2026/at260038.html",
+   "published_at": "2026-12-09T12:11+09:00",
+   "severity_original": "注意喚起",
+   "content_type": "vulnerability_advisory",
+   "stale_source": false,
+   "evidence_class": "J2"
+  },
+  {
+   "source": "JPCERT/CC",
+   "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+   "link": "https://www.jpcert.or.jp/at/2026/at260037.html",
+   "published_at": "2026-12-09T12:11+09:00",
+   "severity_original": "注意喚起",
+   "content_type": "vulnerability_advisory",
+   "stale_source": false,
+   "evidence_class": "J2"
+  },
+  {
+   "source": "JPCERT/CC",
    "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
    "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#1",
    "published_at": "2026-12-09T09:30+09:00",
@@ -708,44 +732,24 @@
    "content_type": "vulnerability_advisory",
    "stale_source": false,
    "evidence_class": "J2"
-  },
-  {
-   "source": "JPCERT/CC",
-   "title": "Weekly Report: 複数のHPE製品に脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#7",
-   "published_at": "2026-12-09T09:30+09:00",
-   "severity_original": "Weekly Report",
-   "content_type": "vulnerability_advisory",
-   "stale_source": false,
-   "evidence_class": "J2"
-  },
-  {
-   "source": "JPCERT/CC",
-   "title": "Weekly Report: Apache Struts 2に複数の脆弱性",
-   "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#8",
-   "published_at": "2026-12-09T09:30+09:00",
-   "severity_original": "Weekly Report",
-   "content_type": "vulnerability_advisory",
-   "stale_source": false,
-   "evidence_class": "J2"
   }
  ],
  "source_status": {
   "ipa": {
    "ok": true,
-   "last_success": "2026-12-09T01:10:56.481717+00:00",
+   "last_success": "2026-12-09T04:35:56.984743+00:00",
    "error": null,
    "detail": {
     "feeds": {
-     "alert.rdf": 263,
+     "alert.rdf": 265,
      "alert-rss.rdf": 30
     },
-    "notices": 214
+    "notices": 216
    }
   },
   "jpcert": {
    "ok": true,
-   "last_success": "2026-12-09T01:10:56.481717+00:00",
+   "last_success": "2026-12-09T04:35:56.984743+00:00",
    "error": null,
    "detail": {
     "notices": 17
@@ -753,7 +757,7 @@
   },
   "cisa_kev": {
    "ok": true,
-   "last_success": "2026-12-09T01:10:56.481717+00:00",
+   "last_success": "2026-12-09T04:35:56.984743+00:00",
    "error": null,
    "detail": {
     "catalog_total": 1815,
@@ -762,7 +766,7 @@
   },
   "circl": {
    "ok": true,
-   "last_success": "2026-12-09T01:10:56.481717+00:00",
+   "last_success": "2026-12-09T04:35:56.984743+00:00",
    "error": null,
    "detail": {
     "recent_sample": 30,
@@ -771,7 +775,7 @@
   },
   "feodo": {
    "ok": true,
-   "last_success": "2026-12-09T01:10:56.481717+00:00",
+   "last_success": "2026-12-09T04:35:56.984743+00:00",
    "error": null,
    "detail": {
     "entries_total": 5,
@@ -827,7 +831,7 @@
    "QakBot": 1
   },
   "source_updated_at": "2026-03-04 14:28:39 UTC",
-  "fetched_at": "2026-12-09T01:10:56.481717+00:00",
+  "fetched_at": "2026-12-09T04:35:56.984743+00:00",
   "held": false,
   "unavailable": false
  },
@@ -871,8 +875,8 @@
   "updated_at": "2026-11-09"
  },
  "latest_update": {
-  "at": "2026-12-09T01:10:56.481717+00:00",
-  "japan_new": 0,
+  "at": "2026-12-09T04:35:56.984743+00:00",
+  "japan_new": 2,
   "world_new": 0
  },
  "red_analysis": {
@@ -2066,7 +2070,7 @@
    "world": "YELLOW",
    "kev_total": 1815,
    "jpcert_notices": 17,
-   "ipa_notices": 214
+   "ipa_notices": 216
   }
  ]
 }
