@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-24",
-  "japan": "YELLOW",
-  "world": "YELLOW",
-  "kev_total": 1792,
-  "jpcert_notices": 31,
-  "ipa_notices": 213
- },
- {
   "date": "2026-11-25",
   "japan": "YELLOW",
   "world": "YELLOW",
@@ -233,6 +225,14 @@
  },
  {
   "date": "2026-12-23",
+  "japan": "YELLOW",
+  "world": "YELLOW",
+  "kev_total": 1863,
+  "jpcert_notices": 29,
+  "ipa_notices": 220
+ },
+ {
+  "date": "2026-12-24",
   "japan": "YELLOW",
   "world": "YELLOW",
   "kev_total": 1863,
