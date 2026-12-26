@@ -57,5 +57,35 @@
   "cards_added": [],
   "cards_removed": [],
   "resolution_reason": null
+ },
+ {
+  "at": "2026-12-26T01:10:27.203222+00:00",
+  "scope": "world",
+  "from_level": "YELLOW",
+  "to_level": "BLUE",
+  "kind": "evidence_changed",
+  "reasons": [
+   {
+    "source": "CISA KEV",
+    "title": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+    "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "published_at": "2026-12-16"
+   },
+   {
+    "source": "CISA KEV",
+    "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+    "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "published_at": "2026-12-16"
+   },
+   {
+    "source": "CISA KEV",
+    "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+    "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "published_at": "2026-12-16"
+   }
+  ],
+  "cards_added": [],
+  "cards_removed": [],
+  "resolution_reason": "警戒の根拠となった情報が対象期間を過ぎた、または経過観測に移行したため"
  }
 ]
