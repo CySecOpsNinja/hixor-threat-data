@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T13:11:04.826997+00:00",
- "evaluated_at": "2026-12-30T13:11:04.826997+00:00",
+ "generated_at": "2026-12-30T16:36:02.558323+00:00",
+ "evaluated_at": "2026-12-30T16:36:02.558323+00:00",
  "calibration": {
   "active": false,
   "note": null
@@ -23,7 +23,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-28",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "新規",
      "severity_original": "悪用確認済み",
@@ -38,7 +38,7 @@
      "source": "JPCERT/CC",
      "link": "https://www.jpcert.or.jp/at/2026/at260042.html",
      "published_at": "2026-12-24T16:40+09:00",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "新規",
      "severity_original": "注意喚起",
@@ -56,7 +56,7 @@
      "source": "IPA",
      "link": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
      "published_at": "2026-12-22T00:00:00+09:00",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -73,7 +73,7 @@
      "source": "JPCERT/CC",
      "link": "https://www.jpcert.or.jp/at/2026/at260041.html",
      "published_at": "2026-12-18T15:31+09:00",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -91,7 +91,7 @@
      "source": "IPA",
      "link": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html",
      "published_at": "2026-12-18T00:00:00+09:00",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -109,7 +109,7 @@
      "source": "IPA",
      "link": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
      "published_at": "2026-12-18T00:00:00+09:00",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -126,7 +126,7 @@
      "source": "JPCERT/CC",
      "link": "https://www.jpcert.or.jp/at/2026/at260040.html",
      "published_at": "2026-12-17T15:50+09:00",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -144,7 +144,7 @@
      "source": "IPA",
      "link": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
      "published_at": "2026-12-17T00:00:00+09:00",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中",
      "severity_original": "注意喚起",
@@ -162,7 +162,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-16",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
@@ -177,7 +177,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-16",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
@@ -192,7 +192,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-16",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
@@ -207,7 +207,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-16",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "J2",
      "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
@@ -336,20 +336,145 @@
   "world": {
    "level": "YELLOW",
    "level_label": "警戒",
-   "held": false,
-   "held_info": null,
+   "held": true,
+   "held_info": {
+    "sources_down": [
+     "CIRCL"
+    ],
+    "since": "2026-12-30T16:36:02.558323+00:00"
+   },
    "previous_level": null,
-   "summary": "重大な脅威が進行中です。根拠は下記のとおりです。対象製品を利用している場合は備えを優先してください。",
+   "summary": "重大な脅威が進行中です。根拠は下記のとおりです。対象製品を利用している場合は備えを優先してください。(一部の情報源が停止しているため、前回の判定を保持しています。)",
    "unknown_reason": null,
-   "caution": null,
+   "caution": "一部情報源が停止中のため、前回の判定を保持しています(停止中: CIRCL / 12月31日 1時ごろから)。情報が戻り次第、再評価します。",
    "conflict_note": null,
    "evidence": [
+    {
+     "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "source": "CISA KEV",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "published_at": "2026-12-30",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
+     "evidence_class": "W",
+     "lifecycle": "新規",
+     "severity_original": "悪用確認済み",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": []
+    },
+    {
+     "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+     "source": "CISA KEV",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "published_at": "2026-12-30",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
+     "evidence_class": "W",
+     "lifecycle": "新規",
+     "severity_original": "悪用確認済み",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": []
+    },
+    {
+     "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+     "source": "CISA KEV",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "published_at": "2026-12-30",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
+     "evidence_class": "W",
+     "lifecycle": "新規",
+     "severity_original": "悪用確認済み",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": []
+    },
+    {
+     "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+     "source": "CISA KEV",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "published_at": "2026-12-30",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
+     "evidence_class": "W",
+     "lifecycle": "新規",
+     "severity_original": "悪用確認済み",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": []
+    },
+    {
+     "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+     "source": "CISA KEV",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "published_at": "2026-12-30",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
+     "evidence_class": "W",
+     "lifecycle": "新規",
+     "severity_original": "悪用確認済み",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": []
+    },
+    {
+     "title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+     "source": "CISA KEV",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "published_at": "2026-12-30",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
+     "evidence_class": "W",
+     "lifecycle": "新規",
+     "severity_original": "悪用確認済み",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": []
+    },
+    {
+     "title": "PaperCut MF External Control of File Name or Path Vulnerability",
+     "source": "CISA KEV",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "published_at": "2026-12-30",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
+     "evidence_class": "W",
+     "lifecycle": "新規",
+     "severity_original": "悪用確認済み",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": []
+    },
+    {
+     "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+     "source": "CISA KEV",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "published_at": "2026-12-30",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
+     "evidence_class": "W",
+     "lifecycle": "新規",
+     "severity_original": "悪用確認済み",
+     "note": null,
+     "ransomware_tier": null,
+     "stale_source": false,
+     "content_type": "vulnerability_advisory",
+     "content_signals": []
+    },
     {
      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-29",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "W",
      "lifecycle": "新規",
      "severity_original": "悪用確認済み",
@@ -364,7 +489,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-29",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "W",
      "lifecycle": "新規",
      "severity_original": "悪用確認済み",
@@ -379,7 +504,7 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-29",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "W",
      "lifecycle": "新規",
      "severity_original": "悪用確認済み",
@@ -394,129 +519,9 @@
      "source": "CISA KEV",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "published_at": "2026-12-29",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
+     "checked_at": "2026-12-30T16:36:02.558323+00:00",
      "evidence_class": "W",
      "lifecycle": "新規",
-     "severity_original": "悪用確認済み",
-     "note": null,
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": []
-    },
-    {
-     "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-     "source": "CISA KEV",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "published_at": "2026-12-28",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
-     "evidence_class": "J2",
-     "lifecycle": "新規",
-     "severity_original": "悪用確認済み",
-     "note": null,
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": []
-    },
-    {
-     "title": "Six Apart Movable Type Code Injection Vulnerability",
-     "source": "CISA KEV",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "published_at": "2026-12-28",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
-     "evidence_class": "W",
-     "lifecycle": "新規",
-     "severity_original": "悪用確認済み",
-     "note": null,
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": []
-    },
-    {
-     "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-     "source": "CISA KEV",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "published_at": "2026-12-28",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
-     "evidence_class": "W",
-     "lifecycle": "新規",
-     "severity_original": "悪用確認済み",
-     "note": null,
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": []
-    },
-    {
-     "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-     "source": "CISA KEV",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "published_at": "2026-12-23",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
-     "evidence_class": "W",
-     "lifecycle": "継続中（対策なし）",
-     "severity_original": "悪用確認済み",
-     "note": null,
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": []
-    },
-    {
-     "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-     "source": "CISA KEV",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "published_at": "2026-12-23",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
-     "evidence_class": "W",
-     "lifecycle": "継続中（対策なし）",
-     "severity_original": "悪用確認済み",
-     "note": null,
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": []
-    },
-    {
-     "title": "Six Apart Movable Type OS Command Injection Vulnerability",
-     "source": "CISA KEV",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "published_at": "2026-12-23",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
-     "evidence_class": "W",
-     "lifecycle": "継続中（対策なし）",
-     "severity_original": "悪用確認済み",
-     "note": null,
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": []
-    },
-    {
-     "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-     "source": "CISA KEV",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "published_at": "2026-12-23",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
-     "evidence_class": "W",
-     "lifecycle": "継続中（対策なし）",
-     "severity_original": "悪用確認済み",
-     "note": null,
-     "ransomware_tier": null,
-     "stale_source": false,
-     "content_type": "vulnerability_advisory",
-     "content_signals": []
-    },
-    {
-     "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-     "source": "CISA KEV",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "published_at": "2026-12-22",
-     "checked_at": "2026-12-30T13:11:04.826997+00:00",
-     "evidence_class": "W",
-     "lifecycle": "継続中（対策なし）",
      "severity_original": "悪用確認済み",
      "note": null,
      "ransomware_tier": null,
@@ -721,7 +726,7 @@
  "source_status": {
   "ipa": {
    "ok": true,
-   "last_success": "2026-12-30T13:11:04.826997+00:00",
+   "last_success": "2026-12-30T16:36:02.558323+00:00",
    "error": null,
    "detail": {
     "feeds": {
@@ -733,7 +738,7 @@
   },
   "jpcert": {
    "ok": true,
-   "last_success": "2026-12-30T13:11:04.826997+00:00",
+   "last_success": "2026-12-30T16:36:02.558323+00:00",
    "error": null,
    "detail": {
     "notices": 29
@@ -741,25 +746,22 @@
   },
   "cisa_kev": {
    "ok": true,
-   "last_success": "2026-12-30T13:11:04.826997+00:00",
+   "last_success": "2026-12-30T16:36:02.558323+00:00",
    "error": null,
    "detail": {
-    "catalog_total": 1874,
-    "recent_kept": 93
+    "catalog_total": 1882,
+    "recent_kept": 101
    }
   },
   "circl": {
-   "ok": true,
-   "last_success": "2026-12-30T13:11:04.826997+00:00",
-   "error": null,
-   "detail": {
-    "recent_sample": 30,
-    "critical_cvss9_in_sample": 0
-   }
+   "ok": false,
+   "last_success": null,
+   "error": "Unterminated string starting at: line 1 column 26509186 (char 26509185)",
+   "detail": {}
   },
   "feodo": {
    "ok": true,
-   "last_success": "2026-12-30T13:11:04.826997+00:00",
+   "last_success": "2026-12-30T16:36:02.558323+00:00",
    "error": null,
    "detail": {
     "entries_total": 5,
@@ -770,8 +772,9 @@
  },
  "counts_context": {
   "kev": {
-   "catalog_total": 1874,
+   "catalog_total": 1882,
    "daily_added": {
+    "2026-12-30": 8,
     "2026-12-29": 4,
     "2026-12-28": 3,
     "2026-12-23": 4,
@@ -796,14 +799,11 @@
     "2026-11-17": 1
    },
    "ransomware_known_total": 366,
-   "added_last_7d": 11,
+   "added_last_7d": 19,
    "added_prev_7d": 37,
    "baseline_weekly_median": 7
   },
-  "circl": {
-   "recent_sample": 30,
-   "critical_cvss9_in_sample": 0
-  }
+  "circl": {}
  },
  "botnet": {
   "source": "Feodo Tracker (abuse.ch)",
@@ -815,7 +815,7 @@
    "QakBot": 1
   },
   "source_updated_at": "2026-03-04 14:28:39 UTC",
-  "fetched_at": "2026-12-30T13:11:04.826997+00:00",
+  "fetched_at": "2026-12-30T16:36:02.558323+00:00",
   "held": false,
   "unavailable": false
  },
@@ -859,9 +859,9 @@
   "updated_at": "2026-11-09"
  },
  "latest_update": {
-  "at": "2026-12-30T13:11:04.826997+00:00",
+  "at": "2026-12-30T16:36:02.558323+00:00",
   "japan_new": 0,
-  "world_new": 0
+  "world_new": 8
  },
  "red_analysis": {
   "japan": [
@@ -1517,6 +1517,86 @@
    },
    {
     "item": "CVE-2026-149358",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-107105",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-149566",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-13403",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-107101",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-94182",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-160616",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-160618",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-160619",
     "key1": [],
     "key2": [],
     "key1_refs": [],
@@ -2186,6 +2266,86 @@
     "japan_relevant": false,
     "binding_note": null,
     "geography": null
+   },
+   {
+    "item": "CVE-2026-107105",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-149566",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-13403",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-107101",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-94182",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-160616",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-160618",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
+   },
+   {
+    "item": "CVE-2026-160619",
+    "key1": [],
+    "key2": [],
+    "key1_refs": [],
+    "red": false,
+    "japan_relevant": false,
+    "binding_note": null,
+    "geography": null
    }
   ]
  },
@@ -2316,14 +2476,6 @@
   }
  ],
  "history": [
-  {
-   "date": "2026-12-01",
-   "japan": "YELLOW",
-   "world": "BLUE",
-   "kev_total": 1810,
-   "jpcert_notices": 28,
-   "ipa_notices": 214
-  },
   {
    "date": "2026-12-02",
    "japan": "YELLOW",
@@ -2553,6 +2705,14 @@
    "japan": "YELLOW",
    "world": "YELLOW",
    "kev_total": 1874,
+   "jpcert_notices": 29,
+   "ipa_notices": 220
+  },
+  {
+   "date": "2026-12-31",
+   "japan": "YELLOW",
+   "world": "YELLOW",
+   "kev_total": 1882,
    "jpcert_notices": 29,
    "ipa_notices": 220
   }
